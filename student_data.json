@@ -1,0 +1,30 @@
+[
+    {
+        "student_id": "1",
+        "name": "dhruv",
+        "email": "dhruv@gmail.com",
+        "phone": "9876543217",
+        "course": "bca"
+    },
+    {
+        "student_id": "2",
+        "name": "aryan",
+        "email": "aryan@gmail.com",
+        "phone": "7894561230",
+        "course": "bca"
+    },
+    {
+        "student_id": "3",
+        "name": "vivak",
+        "email": "vivak@gmail.com",
+        "phone": "1234567897",
+        "course": "bba"
+    },
+    {
+        "student_id": "4",
+        "name": "rahil",
+        "email": "rahil123@gmail.com",
+        "phone": "7894561234",
+        "course": "mba"
+    }
+]
